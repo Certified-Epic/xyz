@@ -1,0 +1,78 @@
+/* style.css - Polished monochrome star chart with camera & hologram */
+:root{
+  --bg:#05061a;
+  --white:#ffffff;
+  --muted: rgba(255,255,255,0.06);
+  --accent: rgba(255,255,255,0.12);
+  --camera-transition: 900ms cubic-bezier(.22,.9,.12,1);
+  --planet-size: 92px;
+  --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+*{box-sizing:border-box;font-family:var(--font)}
+html,body,#app{height:100%;width:100%;margin:0;padding:0;background:var(--bg);color:var(--white);overflow:hidden}
+#camera{position:absolute;left:0;top:0;width:100%;height:100%;transform-origin:center center;transition:transform var(--camera-transition);will-change:transform}
+#starfield{position:absolute;inset:0;z-index:0;background:radial-gradient(ellipse at center,#071228 0%, rgba(5,6,26,1) 60%);}
+#starfield::after{
+  content:"";position:absolute;inset:0;
+  background-image: radial-gradient(circle at 10% 20%, rgba(255,255,255,0.9) 0px, transparent 1px),
+                    radial-gradient(circle at 40% 70%, rgba(255,255,255,0.85) 0px, transparent 1px),
+                    radial-gradient(circle at 80% 40%, rgba(255,255,255,0.6) 0px, transparent 1px);
+  background-size:3px 3px;opacity:0.8;animation:twinkle 5s linear infinite;filter:blur(0.2px);
+}
+@keyframes twinkle{0%{opacity:0.45}50%{opacity:1}100%{opacity:0.45}}
+
+#center-geo{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2;pointer-events:none;width:360px;height:360px;opacity:0.98}
+#center-geo img{width:100%;height:100%;object-fit:contain;}
+
+/* orbits */
+#orbits{position:absolute;left:0;top:0;width:100%;height:100%;z-index:1;pointer-events:none}
+
+/* planets layer */
+#planets{position:absolute;left:0;top:0;width:100%;height:100%;z-index:3;}
+
+/* planet */
+.planet{position:absolute;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:transform .25s ease;will-change:transform;backdrop-filter:blur(0.5px)}
+.planet .core-img{width:70%;height:70%;object-fit:contain;display:block;filter:drop-shadow(0 0 12px rgba(255,255,255,0.06))}
+.planet .label{position:absolute;bottom:-22px;left:50%;transform:translateX(-50%);font-size:12px;background:rgba(0,0,0,0.45);padding:4px 8px;border-radius:6px;border:1px solid rgba(255,255,255,0.04);pointer-events:none}
+
+/* hover rings */
+.planet .hover-rings{position:absolute;inset:-16px;pointer-events:none;opacity:0;transition:opacity .2s}
+.planet.hovered .hover-rings{opacity:1;animation:ringPulse 2s infinite linear}
+@keyframes ringPulse{0%{transform:scale(0.96);opacity:.5}50%{transform:scale(1.06);opacity:1}100%{transform:scale(0.96);opacity:.5}}
+
+/* zoom panel */
+#zoom-panel{position:fixed;inset:6% 8% 6% 8%;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));backdrop-filter:blur(8px);z-index:8;padding:18px;border-radius:12px;display:flex;flex-direction:column;gap:12px;box-shadow:0 10px 30px rgba(0,0,0,0.6)}
+#zoom-panel.hidden{display:none}
+#zoom-panel button{align-self:flex-end;padding:8px 12px;border-radius:8px;background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--white);cursor:pointer}
+
+/* progression list cards */
+#progression-list{display:flex;gap:12px;flex-wrap:wrap}
+.prog{width:160px;height:180px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:10px;padding:12px;display:flex;flex-direction:column;gap:8px;align-items:center;justify-content:flex-start;border:1px solid rgba(255,255,255,0.03)}
+.prog img{width:72px;height:72px;object-fit:contain}
+.progress-title{font-size:13px;text-align:center}
+
+/* achievement states */
+.state-locked{opacity:0.7;filter:grayscale(1) brightness(0.6)}
+.state-available{animation:heartbeat 1.4s infinite}
+@keyframes heartbeat{0%{transform:scale(1)}50%{transform:scale(1.06)}100%{transform:scale(1)}}
+.state-completed{filter:drop-shadow(0 0 18px rgba(255,255,255,0.28));opacity:1}
+
+/* hologram */
+#holo{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;z-index:12;pointer-events:none}
+#holo.hidden{display:none}
+.holo-card{width:520px;background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.015));border-radius:12px;padding:12px;border:1px solid rgba(255,255,255,0.06);backdrop-filter:blur(6px);pointer-events:auto;box-shadow:0 10px 40px rgba(0,0,0,0.6);overflow:hidden}
+.holo-header{display:flex;align-items:center;justify-content:space-between;padding:6px 8px;border-bottom:1px solid rgba(255,255,255,0.02)}
+#holo-title{font-weight:600}
+#holo-body{padding:12px;font-size:14px;min-height:120px;opacity:0.95}
+.holo-actions{display:flex;gap:8px;justify-content:flex-end;padding-top:8px}
+.holo-card::after{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:linear-gradient(90deg, transparent, rgba(255,255,255,0.06), transparent);mix-blend-mode:screen}
+
+/* admin button & modal */
+#admin-btn{position:fixed;right:14px;bottom:14px;background:rgba(0,0,0,0.5);padding:8px 12px;border-radius:10px;border:1px solid rgba(255,255,255,0.06);cursor:pointer;z-index:20}
+#admin-modal{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;z-index:22;pointer-events:none}
+#admin-modal .admin-card{width:640px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);pointer-events:auto}
+#admin-modal.hidden{display:none}
+#admin-json{width:100%;height:340px;background:#07111a;color:var(--white);border-radius:8px;padding:8px;border:1px solid rgba(255,255,255,0.03);font-family:monospace;resize:vertical}
+
+/* small helpers */
+.hidden{display:none}

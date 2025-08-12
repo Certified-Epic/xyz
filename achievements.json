@@ -1,0 +1,252 @@
+[
+  {
+    "id": "c0n0",
+    "cluster": 0,
+    "order": 0,
+    "title": "Achievement 1-1",
+    "short": "Short description for 1-1",
+    "description": "This is a more detailed description for Achievement 1-1. Complete tasks to unlock further junctions.",
+    "icon": "https://files.catbox.moe/i76wxr.png",
+    "state": "available"
+  },
+  {
+    "id": "c0n1",
+    "cluster": 0,
+    "order": 1,
+    "title": "Achievement 1-2",
+    "short": "Short description for 1-2",
+    "description": "This is a more detailed description for Achievement 1-2. Complete tasks to unlock further junctions.",
+    "icon": "https://files.catbox.moe/i76wxr.png",
+    "state": "locked"
+  },
+  {
+    "id": "c0n2",
+    "cluster": 0,
+    "order": 2,
+    "title": "Achievement 1-3",
+    "short": "Short description for 1-3",
+    "description": "This is a more detailed description for Achievement 1-3. Complete tasks to unlock further junctions.",
+    "icon": "https://files.catbox.moe/i76wxr.png",
+    "state": "locked"
+  },
+  {
+    "id": "c0n3",
+    "cluster": 0,
+    "order": 3,
+    "title": "Achievement 1-4",
+    "short": "Short description for 1-4",
+    "description": "This is a more detailed description for Achievement 1-4. Complete tasks to unlock further junctions.",
+    "icon": "https://files.catbox.moe/i76wxr.png",
+    "state": "locked"
+  },
+  {
+    "id": "c0n4",
+    "cluster": 0,
+    "order": 4,
+    "title": "Achievement 1-5",
+    "short": "Short description for 1-5",
+    "description": "This is a more detailed description for Achievement 1-5. Complete tasks to unlock further junctions.",
+    "icon": "https://files.catbox.moe/i76wxr.png",
+    "state": "locked"
+  },
+  {
+    "id": "c1n0",
+    "cluster": 1,
+    "order": 0,
+    "title": "Achievement 2-1",
+    "short": "Short description for 2-1",
+    "description": "This is a more detailed description for Achievement 2-1. Complete tasks to unlock further junctions.",
+    "icon": "https://files.catbox.moe/i76wxr.png",
+    "state": "available"
+  },
+  {
+    "id": "c1n1",
+    "cluster": 1,
+    "order": 1,
+    "title": "Achievement 2-2",
+    "short": "Short description for 2-2",
+    "description": "This is a more detailed description for Achievement 2-2. Complete tasks to unlock further junctions.",
+    "icon": "https://files.catbox.moe/i76wxr.png",
+    "state": "locked"
+  },
+  {
+    "id": "c1n2",
+    "cluster": 1,
+    "order": 2,
+    "title": "Achievement 2-3",
+    "short": "Short description for 2-3",
+    "description": "This is a more detailed description for Achievement 2-3. Complete tasks to unlock further junctions.",
+    "icon": "https://files.catbox.moe/i76wxr.png",
+    "state": "locked"
+  },
+  {
+    "id": "c1n3",
+    "cluster": 1,
+    "order": 3,
+    "title": "Achievement 2-4",
+    "short": "Short description for 2-4",
+    "description": "This is a more detailed description for Achievement 2-4. Complete tasks to unlock further junctions.",
+    "icon": "https://files.catbox.moe/i76wxr.png",
+    "state": "locked"
+  },
+  {
+    "id": "c1n4",
+    "cluster": 1,
+    "order": 4,
+    "title": "Achievement 2-5",
+    "short": "Short description for 2-5",
+    "description": "This is a more detailed description for Achievement 2-5. Complete tasks to unlock further junctions.",
+    "icon": "https://files.catbox.moe/i76wxr.png",
+    "state": "locked"
+  },
+  {
+    "id": "c2n0",
+    "cluster": 2,
+    "order": 0,
+    "title": "Achievement 3-1",
+    "short": "Short description for 3-1",
+    "description": "This is a more detailed description for Achievement 3-1. Complete tasks to unlock further junctions.",
+    "icon": "https://files.catbox.moe/i76wxr.png",
+    "state": "available"
+  },
+  {
+    "id": "c2n1",
+    "cluster": 2,
+    "order": 1,
+    "title": "Achievement 3-2",
+    "short": "Short description for 3-2",
+    "description": "This is a more detailed description for Achievement 3-2. Complete tasks to unlock further junctions.",
+    "icon": "https://files.catbox.moe/i76wxr.png",
+    "state": "locked"
+  },
+  {
+    "id": "c2n2",
+    "cluster": 2,
+    "order": 2,
+    "title": "Achievement 3-3",
+    "short": "Short description for 3-3",
+    "description": "This is a more detailed description for Achievement 3-3. Complete tasks to unlock further junctions.",
+    "icon": "https://files.catbox.moe/i76wxr.png",
+    "state": "locked"
+  },
+  {
+    "id": "c2n3",
+    "cluster": 2,
+    "order": 3,
+    "title": "Achievement 3-4",
+    "short": "Short description for 3-4",
+    "description": "This is a more detailed description for Achievement 3-4. Complete tasks to unlock further junctions.",
+    "icon": "https://files.catbox.moe/i76wxr.png",
+    "state": "locked"
+  },
+  {
+    "id": "c2n4",
+    "cluster": 2,
+    "order": 4,
+    "title": "Achievement 3-5",
+    "short": "Short description for 3-5",
+    "description": "This is a more detailed description for Achievement 3-5. Complete tasks to unlock further junctions.",
+    "icon": "https://files.catbox.moe/i76wxr.png",
+    "state": "locked"
+  },
+  {
+    "id": "c3n0",
+    "cluster": 3,
+    "order": 0,
+    "title": "Achievement 4-1",
+    "short": "Short description for 4-1",
+    "description": "This is a more detailed description for Achievement 4-1. Complete tasks to unlock further junctions.",
+    "icon": "https://files.catbox.moe/i76wxr.png",
+    "state": "available"
+  },
+  {
+    "id": "c3n1",
+    "cluster": 3,
+    "order": 1,
+    "title": "Achievement 4-2",
+    "short": "Short description for 4-2",
+    "description": "This is a more detailed description for Achievement 4-2. Complete tasks to unlock further junctions.",
+    "icon": "https://files.catbox.moe/i76wxr.png",
+    "state": "locked"
+  },
+  {
+    "id": "c3n2",
+    "cluster": 3,
+    "order": 2,
+    "title": "Achievement 4-3",
+    "short": "Short description for 4-3",
+    "description": "This is a more detailed description for Achievement 4-3. Complete tasks to unlock further junctions.",
+    "icon": "https://files.catbox.moe/i76wxr.png",
+    "state": "locked"
+  },
+  {
+    "id": "c3n3",
+    "cluster": 3,
+    "order": 3,
+    "title": "Achievement 4-4",
+    "short": "Short description for 4-4",
+    "description": "This is a more detailed description for Achievement 4-4. Complete tasks to unlock further junctions.",
+    "icon": "https://files.catbox.moe/i76wxr.png",
+    "state": "locked"
+  },
+  {
+    "id": "c3n4",
+    "cluster": 3,
+    "order": 4,
+    "title": "Achievement 4-5",
+    "short": "Short description for 4-5",
+    "description": "This is a more detailed description for Achievement 4-5. Complete tasks to unlock further junctions.",
+    "icon": "https://files.catbox.moe/i76wxr.png",
+    "state": "locked"
+  },
+  {
+    "id": "c4n0",
+    "cluster": 4,
+    "order": 0,
+    "title": "Achievement 5-1",
+    "short": "Short description for 5-1",
+    "description": "This is a more detailed description for Achievement 5-1. Complete tasks to unlock further junctions.",
+    "icon": "https://files.catbox.moe/i76wxr.png",
+    "state": "available"
+  },
+  {
+    "id": "c4n1",
+    "cluster": 4,
+    "order": 1,
+    "title": "Achievement 5-2",
+    "short": "Short description for 5-2",
+    "description": "This is a more detailed description for Achievement 5-2. Complete tasks to unlock further junctions.",
+    "icon": "https://files.catbox.moe/i76wxr.png",
+    "state": "locked"
+  },
+  {
+    "id": "c4n2",
+    "cluster": 4,
+    "order": 2,
+    "title": "Achievement 5-3",
+    "short": "Short description for 5-3",
+    "description": "This is a more detailed description for Achievement 5-3. Complete tasks to unlock further junctions.",
+    "icon": "https://files.catbox.moe/i76wxr.png",
+    "state": "locked"
+  },
+  {
+    "id": "c4n3",
+    "cluster": 4,
+    "order": 3,
+    "title": "Achievement 5-4",
+    "short": "Short description for 5-4",
+    "description": "This is a more detailed description for Achievement 5-4. Complete tasks to unlock further junctions.",
+    "icon": "https://files.catbox.moe/i76wxr.png",
+    "state": "locked"
+  },
+  {
+    "id": "c4n4",
+    "cluster": 4,
+    "order": 4,
+    "title": "Achievement 5-5",
+    "short": "Short description for 5-5",
+    "description": "This is a more detailed description for Achievement 5-5. Complete tasks to unlock further junctions.",
+    "icon": "https://files.catbox.moe/i76wxr.png",
+    "state": "locked"
+  }
+]

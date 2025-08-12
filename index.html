@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>ULTIMATE 100% REAL LIFE ACHIEVEMENT TRACKER</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<audio id="bg-music" loop src="https://files.catbox.moe/ej4uff.mp3"></audio>
+<div id="app">
+  <div id="camera">
+    <div id="starfield"></div>
+
+    <div id="center-geo" class="no-filter">
+      <img src="https://files.catbox.moe/8eyie5.png" alt="Center geometry" />
+    </div>
+
+    <svg id="orbits" xmlns="http://www.w3.org/2000/svg"></svg>
+
+    <div id="planets"></div>
+  </div>
+
+  <div id="zoom-panel" class="hidden">
+    <button id="zoom-close">Back</button>
+    <div id="cluster-title"></div>
+    <div id="progression-list"></div>
+  </div>
+
+  <div id="holo" class="hidden" aria-hidden="true">
+    <div class="holo-card">
+      <div class="holo-header">
+        <div id="holo-title">Achievement</div>
+        <button id="holo-close">×</button>
+      </div>
+      <div id="holo-body"></div>
+      <div class="holo-actions">
+        <button id="holo-complete">Complete</button>
+        <button id="holo-download">Download JSON</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="admin-btn">Admin</div>
+
+  <div id="admin-modal" class="hidden">
+    <div class="admin-card">
+      <h3>Admin - Edit Achievements</h3>
+      <div id="admin-login">
+        <input id="admin-pass" type="password" placeholder="password"/>
+        <button id="admin-login-btn">Unlock</button>
+        <div id="admin-msg"></div>
+      </div>
+      <div id="admin-editor" class="hidden">
+        <textarea id="admin-json" spellcheck="false"></textarea>
+        <div class="admin-actions">
+          <button id="admin-save">Save (to localStorage)</button>
+          <button id="admin-download">Download</button>
+          <button id="admin-close">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
